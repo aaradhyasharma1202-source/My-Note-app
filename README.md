@@ -2,6 +2,17 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Supabase configuration
+
+The app requires these environment variables:
+
+- `VITE_SUPABASE_URL` — your Supabase project URL
+- `VITE_SUPABASE_ANON_KEY` — your Supabase anon/public key
+
+For local development, copy `.env.example` to `.env` and replace the placeholder values.
+
+For Vercel, add both variables in **Project Settings → Environment Variables**. Make sure they are enabled for the deployment environment (Production, Preview, or Development), then redeploy so Vite can include them in the build. Vite environment variables are read at build time.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
